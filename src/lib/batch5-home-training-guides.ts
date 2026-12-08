@@ -8,6 +8,9 @@ export const homeTrainingCards: CardLink[] = [
 
 const welfareSource = { label: "AVSAB: Humane Dog Training Position Statement", href: "https://avsab.org/resources/position-statements/", note: "Veterinary behaviour guidance on reward-based training and humane methods." };
 const dogsTrust = { label: "Dogs Trust: Training and behaviour", href: "https://www.dogstrust.org.uk/dog-advice/training", note: "Practical reward-based dog training and behaviour resources." };
+const settlePhoto = { label: "Dog resting on a mat by a home entrance — Evgeny Matveev / Unsplash", href: "https://unsplash.com/photos/a-dog-laying-on-a-mat-in-front-of-a-house-nvK5CNavtzg", note: "Photograph used under the Unsplash License." };
+const visitorPhoto = { label: "Dog at a home front door — Dominic Chasse / Unsplash", href: "https://unsplash.com/photos/a-dog-sitting-in-the-front-door-of-a-house-NNJAx_2GHgU", note: "Photograph used under the Unsplash License." };
+const handlingPhoto = { label: "Dog giving its paw to its owner — Erin Vey / Unsplash", href: "https://unsplash.com/photos/a-dog-is-giving-a-paw-to-its-owner-gpKBmtF3LWk", note: "Photograph used under the Unsplash License." };
 
 export const homeTrainingGuides: GuideContent[] = [
   {
@@ -15,7 +18,7 @@ export const homeTrainingGuides: GuideContent[] = [
     title: "How to Teach Your Dog to Settle at Home", seoTitle: "Teach a Dog to Settle at Home | South Africa | Dog Haven",
     description: "A practical, reward-based plan to teach a dog to relax on a mat at home. Learn setup, short practice sessions, gradual distractions, and when to get help.",
     intro: "A settle cue is a useful everyday skill: it gives your dog a familiar place to rest while you work, eat, or welcome calm activity at home. It does not switch off fear, pain, excess energy, or separation distress. Start when your dog is comfortable and able to rest, use rewards, and build the skill in small steps rather than holding the dog on the mat.", updated: "2026-12-08",
-    primaryImage: { src: "/images/guides/dog-training-settle-mat-home.webp", alt: "A senior black Labrador resting on a mustard mat while its owner reads nearby", width: 1536, height: 1024 },
+    primaryImage: { src: "/images/guides/dog-training-settle-mat-home.webp", alt: "Golden dog resting on a paved home entrance among potted plants", width: 3840, height: 2560 },
     quickFacts: ["Choose a quiet, non-slip mat away from a busy doorway.", "Reward relaxed choices; do not pin, tether, or repeatedly place a dog on the mat.", "Use several very short sessions and stop while your dog is still comfortable.", "Panting, pacing, trembling, repeated attempts to leave, or inability to rest may mean the setup is too difficult or the dog needs other support."],
     sections: [
       { heading: "What a settle exercise teaches", body: ["The aim is for your dog to choose a comfortable resting spot and gradually remain relaxed while ordinary household activity happens. A mat can become a clear visual cue, but it is not a punishment place or a substitute for a safe bed, exercise, sniffing, companionship, or veterinary care.", "Some dogs already relax easily; others need help with sleep, pain, noise sensitivity, or anxiety before a training exercise will be useful. If restlessness is sudden, persistent, or paired with signs of pain or illness, speak to your vet first."] },
@@ -31,14 +34,14 @@ export const homeTrainingGuides: GuideContent[] = [
       { question: "Can a settle mat help with separation anxiety?", answer: "A mat skill alone does not treat separation distress. If your dog panics when left, vocalises, destroys exits, toilets, or cannot eat when alone, speak to a vet and seek behaviour support." },
       { question: "What if my dog keeps getting off the mat?", answer: "Let them leave and make the next repetition easier. The session may be too long, the area too busy, or the dog may need a toilet break, movement, rest, or a different surface." },
     ],
-    related: [homeTrainingCards[1], homeTrainingCards[2], { title: "Dog Training in South Africa", description: "Explore humane foundations, common behaviour questions, and finding help.", href: "/training/dog-training-south-africa" }], sources: [welfareSource, dogsTrust],
+    related: [homeTrainingCards[1], homeTrainingCards[2], { title: "Dog Training in South Africa", description: "Explore humane foundations, common behaviour questions, and finding help.", href: "/training/dog-training-south-africa" }], sources: [welfareSource, dogsTrust, settlePhoto],
   },
   {
     slug: "dog-visitor-training-at-home-south-africa", path: "/training/dog-visitor-training-at-home-south-africa", hubTitle: "Dog Training", hubPath: "/training",
     title: "How to Train Your Dog to Greet Visitors Calmly", seoTitle: "Dog Visitor Training at Home | Calm Greetings | Dog Haven",
     description: "Prepare a dog for visitors with a safe doorway setup, gradual practice, and reward-based calm greeting routines for South African homes.",
     intro: "Visitors can make a dog excited, worried, or both. A calmer arrival starts with management: give the dog room, keep the doorway safe, and let greetings happen only when everyone is comfortable. Practise the routine before guests arrive so you are not trying to teach a new skill in the middle of the busiest moment.", updated: "2026-12-08",
-    primaryImage: { src: "/images/guides/dog-training-visitors-home.webp", alt: "A whippet stays beside its owner as a visitor calmly tosses a treat in a sunny courtyard", width: 1536, height: 1024 },
+    primaryImage: { src: "/images/guides/dog-training-visitors-home.webp", alt: "Curly-coated dog waiting behind a home front door", width: 3840, height: 2560 },
     quickFacts: ["Use a gate, closed interior door, or quiet room before opening the front door if needed.", "Ask visitors to ignore the dog at first and avoid leaning over, reaching, or staring.", "Reward four paws on the floor, looking back to you, or choosing to move away.", "Growling, snapping, lunging, hiding, or intense fear means safety and professional guidance take priority over greetings."],
     sections: [
       { heading: "Read what your dog is communicating", body: ["Barking, jumping, hiding, freezing, and rushing the door can have different causes. A dog may be excited, uncertain, fearful, frustrated, or trying to create distance. Look at the whole body: stiffness, tucked posture, turning away, repeated lip licking, yawning, panting, hard staring, or attempts to retreat can signal discomfort.", "Do not assume a dog wants to be touched because they approach or take food. Give them the option to move away, and ask guests to follow your instructions. If your dog has a bite history or has threatened someone, use secure separation and get qualified professional help before attempting direct greetings."] },
@@ -54,14 +57,14 @@ export const homeTrainingGuides: GuideContent[] = [
       { question: "Should I let my dog greet every visitor?", answer: "No. A dog can remain comfortably separated with a bed, water, and something familiar to do. Greeting is optional, and safety comes first." },
       { question: "What if my dog growls at a visitor?", answer: "Create distance and safely separate the dog without punishing the growl. Prevent another approach and contact a veterinarian or qualified behaviour professional for a safety plan." },
     ],
-    related: [homeTrainingCards[0], homeTrainingCards[2], { title: "Dog Behaviour Problems", description: "Understand barking, jumping, reactivity, fear, and support options.", href: "/training/dog-behaviour-problems-south-africa" }], sources: [welfareSource, dogsTrust],
+    related: [homeTrainingCards[0], homeTrainingCards[2], { title: "Dog Behaviour Problems", description: "Understand barking, jumping, reactivity, fear, and support options.", href: "/training/dog-behaviour-problems-south-africa" }], sources: [welfareSource, dogsTrust, visitorPhoto],
   },
   {
     slug: "dog-handling-training-at-home-south-africa", path: "/training/dog-handling-training-at-home-south-africa", hubTitle: "Dog Training", hubPath: "/training",
     title: "How to Help Your Dog Accept Paw and Grooming Care", seoTitle: "Dog Handling Training at Home | Paws and Grooming | Dog Haven",
     description: "A gentle step-by-step plan to help dogs feel safer with paw checks, brushing, and everyday handling at home, with signs to pause and get help.",
     intro: "Paw checks, brushing, harnesses, and vet examinations are easier when a dog has had a chance to become comfortable with touch. Build that comfort gradually and let the dog opt out. This guide covers low-pressure practice at home; it does not replace professional grooming or veterinary care when a dog is painful, matted, injured, or frightened.", updated: "2026-12-08",
-    primaryImage: { src: "/images/guides/dog-training-handling-home.webp", alt: "A cream poodle puppy calmly investigates a soft grooming brush beside its young owner", width: 1536, height: 1024 },
+    primaryImage: { src: "/images/guides/dog-training-handling-home.webp", alt: "Brown dog offering its paw to an owner in a bright kitchen", width: 3840, height: 2560 },
     quickFacts: ["Practise when the dog is relaxed, using a non-slip surface and tiny steps.", "Let the dog move away; consent and comfort matter more than finishing a practice session.", "Pair brief touch with a reward, then pause and watch the dog's response.", "Pain, sudden sensitivity, snapping, panic, or severe matting needs veterinary or grooming help."],
     sections: [
       { heading: "Start with comfort and choice", body: ["Handling practice should help a dog predict what will happen and feel safe enough to participate. Begin with the dog choosing to approach you in a quiet place. Sit side-on rather than leaning over, keep your movements slow, and use rewards that suit the dog's diet.", "Do not practise when the dog is sleepy, trapped, eating, guarding a chew, or already worried. Avoid holding the muzzle, pinning the body, or grabbing a paw. If a new touch sensitivity appears, consider pain or illness and arrange a veterinary check before training further."] },
@@ -77,6 +80,6 @@ export const homeTrainingGuides: GuideContent[] = [
       { question: "What if my dog suddenly hates being brushed?", answer: "Stop and check for mats, skin irritation, injury, or pain. Sudden sensitivity deserves veterinary advice; do not brush through a painful area." },
       { question: "Can I practise nail clipping at home?", answer: "You can gradually introduce the sight and sound of tools if your dog is comfortable, but you do not need to trim nails yourself. Ask a veterinarian or groomer for help if the dog is worried or nails are overgrown." },
     ],
-    related: [homeTrainingCards[0], homeTrainingCards[1], { title: "Dog Grooming in South Africa", description: "Coat care, brushing, nail care, and when a groomer or vet should help.", href: "/grooming/dog-grooming-south-africa" }], sources: [welfareSource, dogsTrust],
+    related: [homeTrainingCards[0], homeTrainingCards[1], { title: "Dog Grooming in South Africa", description: "Coat care, brushing, nail care, and when a groomer or vet should help.", href: "/grooming/dog-grooming-south-africa" }], sources: [welfareSource, dogsTrust, handlingPhoto],
   },
 ];
