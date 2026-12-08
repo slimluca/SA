@@ -12,6 +12,7 @@ import { phase20TrainingCards } from "@/lib/phase20-recovery-guides";
 import { phase25TrainingCards } from "@/lib/phase25-breed-lifestyle-guides";
 import { phase27TrainingCards } from "@/lib/phase27-fun-guides";
 import { homeTrainingCards } from "@/lib/batch5-home-training-guides";
+import { homeTrainingBatch6Cards } from "@/lib/batch6-home-training-guides";
 import { createMetadata } from "@/lib/seo";
 
 const baseHub = getHub("training");
@@ -30,12 +31,13 @@ const hub = {
     ...phase25TrainingCards,
     ...phase27TrainingCards,
     ...homeTrainingCards,
+    ...homeTrainingBatch6Cards,
   ],
 };
 
 export const metadata: Metadata = createMetadata({
   title: "Dog Training South Africa | Humane Home Guides | Dog Haven",
-  description: "Reward-based dog training guides for South African homes: settling on a mat, calm visitor greetings, puppy basics, lead manners, recall, and choosing a trainer.",
+  description: "Reward-based dog training guides for South African homes: settling on a mat, calm visitor greetings, crate training, recall, kitchen manners, puppy basics, lead manners, and choosing a trainer.",
   path: hub.path,
 });
 

@@ -3,6 +3,7 @@ import { batch2FlagshipGuides } from "@/lib/batch2-flagship-guides";
 import { batch3FlagshipGuides } from "@/lib/batch3-flagship-guides";
 import { batch4FlagshipGuides } from "@/lib/batch4-flagship-guides";
 import { homeTrainingGuides } from "@/lib/batch5-home-training-guides";
+import { homeTrainingBatch6Guides } from "@/lib/batch6-home-training-guides";
 
 export const flagshipSlugs = [
   "biliary-tick-bite-fever-dogs-south-africa",
@@ -28,6 +29,9 @@ export const flagshipSlugs = [
   "teach-dog-to-settle-at-home-south-africa",
   "dog-visitor-training-at-home-south-africa",
   "dog-handling-training-at-home-south-africa",
+  "crate-training-dog-at-home-south-africa",
+  "dog-recall-training-at-home-south-africa",
+  "stop-dog-counter-surfing-at-home-south-africa",
 ] as const;
 
 export const flagshipGuides: GuideContent[] = [
@@ -723,6 +727,7 @@ export const flagshipGuides: GuideContent[] = [
   ...batch3FlagshipGuides,
   ...batch4FlagshipGuides,
   ...homeTrainingGuides,
+  ...homeTrainingBatch6Guides,
 ];
 
 export function getFlagshipGuide(slug: string, hubPath?: string) {
